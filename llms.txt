@@ -1,0 +1,45 @@
+# 公众号爆款文章创作方法论
+
+> 公众号爆款文章创作方法论 - 多篇融合+人设注入+利他+文笔润色+对抗式审核 | AI-Powered WeChat Article Creation Methodology
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/wechat-explosive-article-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+AI-Powered WeChat Article Creation Methodology
+基于真实创作案例《AI 扔下的生肉，谁来煮？》提炼的完整方法论。
+
+## 内容目录
+
+- 核心公式
+- 五大核心要素
+- 完整创作流程（7 步）
+- 常见陷阱
+- 成功案例
+- 文件结构
+- 使用方法
+- 核心原则
+- 作者
+- 作者 / About the author
+- 开源协议
+- 贡献
+
+## 关键事实
+
+- 名称：公众号爆款文章创作方法论
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/wechat-explosive-article-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/wechat-explosive-article-skill/blob/main/llms.txt)

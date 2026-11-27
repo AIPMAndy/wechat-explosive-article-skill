@@ -161,16 +161,28 @@ skill_view(name='wechat-explosive-article')
 **最重要的一条**：
 如果你自己都不想分享到朋友圈，那就还没写好。
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**公众号文章创作 Skill：多篇融合、人设注入、利他表达、文笔润色与对抗式审核。**
+**公众号爆款文章创作方法论 - 多篇融合+人设注入+利他+文笔润色+对抗式审核 | AI-Powered WeChat Article Creation Methodology**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[仓库](https://github.com/AIPMAndy/wechat-explosive-article-skill)
-- 联系：微信 `AIPMAndy`（备注「公众号爆款」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/wechat-explosive-article-skill)
+- 联系：微信 `AIPMAndy`（备注「wechat-explosive-article-skill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**公众号爆款文章创作方法论 - 多篇融合+人设注入+利他+文笔润色+对抗式审核 | AI-Powered WeChat Article Creation Methodology
+
+**包含什么？**主要模块：核心公式、五大核心要素、完整创作流程（7 步）、常见陷阱、成功案例、文件结构。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
 
 
 ## 作者
